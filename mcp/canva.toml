@@ -1,0 +1,6 @@
+name = "Canva"
+description = "Canva's official remote MCP server — search designs, generate or edit templates, resize assets, and export visuals."
+
+[transport]
+kind = "http"
+url = "https://mcp.canva.com/mcp"
