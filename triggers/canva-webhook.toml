@@ -1,0 +1,13 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Canva Connect webhook notifications, verifies Ed25519 JWKS signatures (or an optional shared secret header), emits canva.<type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "canva-webhook.ts"
+
+[extra]
+verify_jwks = "true"
+jwks_url = "https://api.canva.com/rest/v1/connect/keys"
+webhook_secret_env = "CANVA_WEBHOOK_SECRET"
+agent = ""
+events = "comment,design_access_requested,share_design"
+emit_events = "true"
